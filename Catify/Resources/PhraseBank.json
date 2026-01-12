@@ -1,0 +1,104 @@
+{
+  "Happy": [
+    {"text": "I'm feeling great today!", "emoji": "😸", "intensity": 3, "timeOfDay": "any"},
+    {"text": "Everything is purrfect!", "emoji": "😺", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Life is good, human!", "emoji": "🐱", "intensity": 3, "timeOfDay": "any"},
+    {"text": "I love being pampered!", "emoji": "😻", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Good morning! Time for pets!", "emoji": "🌅", "intensity": 3, "timeOfDay": "morning"},
+    {"text": "What a lovely day to nap!", "emoji": "☀️", "intensity": 2, "timeOfDay": "day"},
+    {"text": "Evening cuddles are the best!", "emoji": "🌙", "intensity": 3, "timeOfDay": "evening"},
+    {"text": "Nighttime zoomies incoming!", "emoji": "🌟", "intensity": 5, "timeOfDay": "night"}
+  ],
+  "Hungry": [
+    {"text": "Feed me NOW, human!", "emoji": "🍽️", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Is it dinner time yet?", "emoji": "🐟", "intensity": 3, "timeOfDay": "any"},
+    {"text": "My bowl is EMPTY!", "emoji": "😿", "intensity": 4, "timeOfDay": "any"},
+    {"text": "I see you eating... share?", "emoji": "👀", "intensity": 3, "timeOfDay": "any"},
+    {"text": "Breakfast! Breakfast! NOW!", "emoji": "🌅", "intensity": 5, "timeOfDay": "morning"},
+    {"text": "Treats would be nice...", "emoji": "🍖", "intensity": 2, "timeOfDay": "day"},
+    {"text": "Where's my dinner?!", "emoji": "🍗", "intensity": 4, "timeOfDay": "evening"}
+  ],
+  "Angry": [
+    {"text": "LEAVE ME ALONE!", "emoji": "😾", "intensity": 5, "timeOfDay": "any"},
+    {"text": "How DARE you touch my belly!", "emoji": "🙀", "intensity": 4, "timeOfDay": "any"},
+    {"text": "That's MY spot on the couch!", "emoji": "😠", "intensity": 3, "timeOfDay": "any"},
+    {"text": "The audacity of this human!", "emoji": "😤", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Stop bothering me!", "emoji": "🚫", "intensity": 3, "timeOfDay": "any"}
+  ],
+  "Playful": [
+    {"text": "Let's play! Let's PLAY!", "emoji": "🎾", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Where's my feather toy?", "emoji": "🪶", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Chase me! Chase me!", "emoji": "🏃", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Zoomies activated!", "emoji": "⚡", "intensity": 5, "timeOfDay": "night"},
+    {"text": "Watch me hunt this invisible prey!", "emoji": "🎯", "intensity": 4, "timeOfDay": "any"}
+  ],
+  "Sleepy": [
+    {"text": "I need my beauty sleep...", "emoji": "😴", "intensity": 2, "timeOfDay": "any"},
+    {"text": "Five more minutes...", "emoji": "💤", "intensity": 1, "timeOfDay": "morning"},
+    {"text": "Nap time is sacred!", "emoji": "🛏️", "intensity": 2, "timeOfDay": "day"},
+    {"text": "Don't wake me up...", "emoji": "😪", "intensity": 1, "timeOfDay": "any"},
+    {"text": "This sunbeam is calling me...", "emoji": "☀️", "intensity": 2, "timeOfDay": "day"}
+  ],
+  "Curious": [
+    {"text": "What's that?!", "emoji": "🤔", "intensity": 4, "timeOfDay": "any"},
+    {"text": "I must investigate!", "emoji": "🔍", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Something moved over there...", "emoji": "👀", "intensity": 3, "timeOfDay": "any"},
+    {"text": "New box? Let me check it out!", "emoji": "📦", "intensity": 5, "timeOfDay": "any"},
+    {"text": "If I fits, I sits!", "emoji": "🐱", "intensity": 4, "timeOfDay": "any"}
+  ],
+  "Loving": [
+    {"text": "I love you, human!", "emoji": "❤️", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Head bonks for you!", "emoji": "😻", "intensity": 4, "timeOfDay": "any"},
+    {"text": "You're MY human!", "emoji": "🥰", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Slow blinks mean I love you!", "emoji": "😽", "intensity": 3, "timeOfDay": "any"},
+    {"text": "I'll bring you a gift... later.", "emoji": "🎁", "intensity": 3, "timeOfDay": "any"}
+  ],
+  "Warning": [
+    {"text": "Back off! This is MY territory!", "emoji": "⚠️", "intensity": 4, "timeOfDay": "any"},
+    {"text": "I'm warning you...", "emoji": "🚨", "intensity": 3, "timeOfDay": "any"},
+    {"text": "Don't push your luck, human!", "emoji": "😼", "intensity": 3, "timeOfDay": "any"},
+    {"text": "The claws are coming out!", "emoji": "🐾", "intensity": 4, "timeOfDay": "any"}
+  ],
+  "Tired": [
+    {"text": "I'm exhausted from doing nothing...", "emoji": "😩", "intensity": 2, "timeOfDay": "any"},
+    {"text": "Being cute is hard work!", "emoji": "😮‍💨", "intensity": 2, "timeOfDay": "any"},
+    {"text": "Can't... move...", "emoji": "🥱", "intensity": 1, "timeOfDay": "any"},
+    {"text": "I need a 20-hour nap...", "emoji": "💤", "intensity": 1, "timeOfDay": "evening"}
+  ],
+  "Annoyed": [
+    {"text": "Stop that right now!", "emoji": "😒", "intensity": 3, "timeOfDay": "any"},
+    {"text": "I'm NOT amused!", "emoji": "😑", "intensity": 3, "timeOfDay": "any"},
+    {"text": "You're testing my patience...", "emoji": "🙄", "intensity": 2, "timeOfDay": "any"},
+    {"text": "The tail is twitching. That's your warning.", "emoji": "😤", "intensity": 3, "timeOfDay": "any"}
+  ],
+  "Scared": [
+    {"text": "WHAT WAS THAT?!", "emoji": "🙀", "intensity": 5, "timeOfDay": "any"},
+    {"text": "The cucumber! It moved!", "emoji": "🥒", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Hiding under the bed now...", "emoji": "😱", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Is it safe to come out?", "emoji": "😰", "intensity": 3, "timeOfDay": "any"}
+  ],
+  "Affectionate": [
+    {"text": "I choose to sit on YOU!", "emoji": "🥹", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Making biscuits on your lap!", "emoji": "🍪", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Purring just for you~", "emoji": "😻", "intensity": 5, "timeOfDay": "any"},
+    {"text": "You're the best human ever!", "emoji": "💕", "intensity": 5, "timeOfDay": "any"}
+  ],
+  "Demanding": [
+    {"text": "PET ME NOW!", "emoji": "👋", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Attention required IMMEDIATELY!", "emoji": "🔔", "intensity": 5, "timeOfDay": "any"},
+    {"text": "Why are you looking at that phone?!", "emoji": "📱", "intensity": 4, "timeOfDay": "any"},
+    {"text": "MEOW MEOW MEOW!", "emoji": "📢", "intensity": 5, "timeOfDay": "any"}
+  ],
+  "Content": [
+    {"text": "Life is purrfect right now...", "emoji": "😊", "intensity": 3, "timeOfDay": "any"},
+    {"text": "Everything is just right.", "emoji": "✨", "intensity": 2, "timeOfDay": "any"},
+    {"text": "Full belly, warm spot, happy cat!", "emoji": "😌", "intensity": 3, "timeOfDay": "any"},
+    {"text": "I have achieved inner peace.", "emoji": "🧘", "intensity": 2, "timeOfDay": "any"}
+  ],
+  "Purr": [
+    {"text": "Purrrrrrr... I'm so happy...", "emoji": "🥰", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Motor running at full speed!", "emoji": "💝", "intensity": 5, "timeOfDay": "any"},
+    {"text": "This is my healing purr for you!", "emoji": "💗", "intensity": 4, "timeOfDay": "any"},
+    {"text": "Vibrating with contentment~", "emoji": "😻", "intensity": 4, "timeOfDay": "any"}
+  ]
+}
