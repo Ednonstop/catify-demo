@@ -2,6 +2,12 @@
 
 **AI Cat Translator & Soundboard** — iOS app showcasing TCA architecture, SwiftUI, and CoreML integration.
 
+The full app will be published here after the review proccess: https://apps.apple.com/app/id/6757395495
+
+Functionality: Human -> Cat, Cat -> Human, knn vectors for personalized translations, CoreML pre-trained model, customizable drag&drop soundboard with Apple Watch remote control, History, CatsList, Onboarding, Paywall, RevenueCat, AdMob, SwiftData, iCloud sync
+
+Full app screenshots (iPhone + Apple Watch): 
+
 <p align="center">
   <img src="screenshots/screenshot-1.png" width="220" alt="Translator - Human to Cat">
   <img src="screenshots/screenshot-2.png" width="220" alt="Translator - Cat to Human">
@@ -10,6 +16,8 @@
 </p>
 
 ---
+
+Simplified version for demo only: 
 
 ## ✨ Features
 
